@@ -1,0 +1,38 @@
+format data : 
+const contohObj = {
+    "2025-11-24": [
+      { time: "08:30", option: "Bangun tidur" },
+      { time: "09:15", option: "Sarapan" },
+      { time: "10:00", option: "Belajar React" },
+      { time: "12:30", option: "Istirahat" },
+      { time: "14:00", option: "Ngoding project" },
+    ],
+    "2025-11-25": [
+      { time: "08:30", option: "Bangun tidur" },
+      { time: "09:15", option: "Sarapan" },
+      { time: "10:00", option: "Belajar React" },
+      { time: "12:30", option: "Istirahat" },
+      { time: "14:00", option: "Ngoding project" },
+    ],
+    "2025-11-26": [
+      { time: "08:30", option: "Bangun tidur" },
+      { time: "09:15", option: "Sarapan" },
+      { time: "10:00", option: "Belajar React" },
+      { time: "12:30", option: "Istirahat" },
+      { time: "14:00", option: "Ngoding project" },
+    ],
+  };
+
+
+format mission data : 
+
+
+
+missionList = [
+  {id : Date now(), mission : "mengerjakan tugas", "estimasi" : 20, "prog" : 0},
+  {id : Date now(), mission : "tawuran lawan tk sebelah", "estimasi" : 10, "prog" : 0},
+  {id : Date now(), mission : "menceritakan kisah nabi", "estimasi" : 100, "prog" : 0},
+  {id : Date now(), mission : "belajar bahasa inggris", "estimasi" : 67, "prog" : 0},
+  
+
+]
