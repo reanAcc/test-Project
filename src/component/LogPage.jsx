@@ -49,18 +49,19 @@ function LogPage() {
 
     Object.entries(logData).map(([date, list]) => {
       list.map((item) => {
-        x[item.option] = item.duration;
+        const current = x[item.option] || 0;
+        x[item.option] = current + item.duration;
       });
     });
 
     localStorage.setItem("progressList", JSON.stringify(x));
+
+    const n = JSON.parse(localStorage.getItem("progressList"));
+
+    Object.entries(n).forEach(([key, value]) => {
+      console.log(key, value);
+    });
   }, [logData]);
-
-  const n = JSON.parse(localStorage.getItem("progressList"));
-
-  Object.entries(n).forEach(([key, value]) => {
-    console.log(key, value);
-  });
 
   // console.log(logData["2025-11-13"][0].duration);
 

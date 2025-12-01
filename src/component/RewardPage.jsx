@@ -55,11 +55,11 @@ function RewardPage() {
     </div>
   ));
 
-  const format = [
-    { id: 1, reward: "warnet 2 jam", target: 4, done: false },
-    { id: 2, reward: "warnet 2 jam", target: 8, done: false },
-    { id: 3, reward: "warnet 2 jam", target: 12, done: false },
-  ];
+  // const format = [
+  //   { id: 1, reward: "warnet 2 jam", target: 4, done: false },
+  //   { id: 2, reward: "warnet 2 jam", target: 8, done: false },
+  //   { id: 3, reward: "warnet 2 jam", target: 12, done: false },
+  // ];
 
   return (
     <>
