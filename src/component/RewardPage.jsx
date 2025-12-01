@@ -75,7 +75,7 @@ function RewardPage() {
         {renderList}
 
         <button
-          className="absolute w-8 h-8 bg-black text-white text-md rounded-2xl right-5 bottom-5 cursor-pointer active:scale-80"
+          className="absolute w-8 h-8 bg-black text-white text-md rounded-2xl right-5 bottom-25 cursor-pointer active:scale-80"
           onClick={() => {
             setIsActive(true);
           }}

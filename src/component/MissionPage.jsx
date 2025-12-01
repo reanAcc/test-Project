@@ -99,7 +99,7 @@ function MissionPage() {
           setMissionData={setMissionData}
         />
         <button
-          className="w-8 h-8 rounded-2xl bg-black text-white absolute bottom-5 right-5 text-lg pb-0.5 transition-all duration-75 active:scale-80 cursor-pointer"
+          className="w-8 h-8 rounded-2xl bg-black text-white absolute bottom-25 right-5 text-lg pb-0.5 transition-all duration-75 active:scale-80 cursor-pointer"
           onClick={() => {
             active ? setActive(false) : setActive(true);
           }}

@@ -26,7 +26,7 @@ function AddNewMission({ active, setActive, missionData, setMissionData }) {
           onChange={(e) => {
             setMission(e.target.value);
           }}
-          className="mr-3 border boder-white text-white text-sm h-8 ml-10  rounded-lg px-2"
+          className="mr-3 border boder-white text-white text-sm h-8 ml-10 w-40  rounded-lg px-2"
         />
         <input
           type="number"

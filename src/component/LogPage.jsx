@@ -79,7 +79,7 @@ function LogPage() {
         <div className="absolute w-full h-screen bg-green-900 -z-10"></div>
 
         <button
-          className="absolute w-8 h-8 rounded-2xl bg-black text-white font-bold text-lg bottom-5 right-5 pb-0.5 hover:scale-120 cursor-pointer transition-all duration-75"
+          className="absolute w-8 h-8 rounded-2xl bg-black text-white font-bold text-lg bottom-25 right-5 pb-0.5 hover:scale-120 cursor-pointer transition-all duration-75"
           onClick={() => {
             addDateActive ? setAddDateActive(false) : setAddDateActive(true);
           }}
